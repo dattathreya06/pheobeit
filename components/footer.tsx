@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import { Mail, Phone, MapPin, Linkedin, Twitter } from "lucide-react"
 
 export function Footer() {
@@ -6,9 +7,20 @@ export function Footer() {
     <footer className="bg-card border-t border-border mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-          <div>
-            <h3 className="font-bold text-lg mb-4">Phoebe IT</h3>
-            <p className="text-muted-foreground text-sm">Enterprise IT solutions for businesses across the UAE.</p>
+      <div>
+            <Link href="/" className="flex items-center gap-2 mb-4">
+              <div className="w-50 h-35 relative">
+                <Image
+                  src="/images/Phoebe IT -Logo-nobg.png"
+                  alt="Phoebe IT logo"
+                  fill
+                  className="object-contain"
+                />
+              </div>
+            </Link>
+            <p className="text-muted-foreground text-sm">
+              Enterprise IT solutions for businesses across the UAE.
+            </p>
           </div>
           <div>
             <h4 className="font-semibold mb-4">Services</h4>

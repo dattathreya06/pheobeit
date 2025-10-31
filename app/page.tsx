@@ -2,7 +2,12 @@ import { Navigation } from "@/components/navigation";
 import { Footer } from "@/components/footer";
 import { ServiceCard } from "@/components/service-card";
 import { HeroSlider } from "@/components/hero-slider";
-import { CaseStudiesSlider } from "@/components/case-studies-slider";
+import {
+  CaseStudiesSlider,
+  ProjectsSlider,
+  ClientsSlider,
+  PartnersSlider,
+} from "@/components/case-studies-slider";
 import {
   Server,
   Shield,
@@ -176,8 +181,43 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Case Studies Slider */}
+      <section className="py-10 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Services & Solutions</h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+              Proven success stories from our enterprise clients
+            </p>
+          </div>
+          <CaseStudiesSlider />
+        </div>
+      </section>
+
+      <section className=" px-4 sm:px-6 lg:px-8">
+        <ClientsSlider />
+      </section>
+
+      <section className="py-6 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Our Projects</h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+              Proven success stories from our enterprise clients
+            </p>
+          </div>
+          <ProjectsSlider />
+        </div>
+      </section>
+
+      <section className=" px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <PartnersSlider />
+        </div>
+      </section>
+
       {/* Services Overview */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8">
+      {/* <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold mb-4">Our Services</h2>
@@ -221,7 +261,7 @@ export default function Home() {
             />
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Extended Services Grid */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-card/50">
@@ -341,21 +381,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Case Studies Slider */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold mb-4">Our Case Studies</h2>
-            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Proven success stories from our enterprise clients
-            </p>
-          </div>
-          <CaseStudiesSlider />
-        </div>
-      </section>
-
       {/* Testimonials */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-card/50">
+      <section className="py-5 px-4 sm:px-6 lg:px-8 bg-card/50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-4xl font-bold mb-12 text-center">
             What Our Clients Say

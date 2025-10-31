@@ -51,36 +51,190 @@ export function Navigation() {
               onClick={handleNavClick}
               className="text-foreground hover:text-secondary transition"
             >
-              About
+              About Us
             </Link>
             <div className="relative group">
               <button className="text-foreground hover:text-secondary transition">
                 Services
               </button>
-              <div className="absolute left-0 mt-0 w-48 bg-card border border-border rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
-                <Link
-                  href="/services/infrastructure"
-                  onClick={handleNavClick}
-                  className="block px-4 py-2 hover:bg-muted rounded-t-lg"
-                >
-                  Infrastructure
-                </Link>
-                <Link
-                  href="/services/cybersecurity"
-                  onClick={handleNavClick}
-                  className="block px-4 py-2 hover:bg-muted"
-                >
-                  Cybersecurity
-                </Link>
-                <Link
-                  href="/services/storage"
-                  onClick={handleNavClick}
-                  className="block px-4 py-2 hover:bg-muted rounded-b-lg"
-                >
-                  Storage & Data
-                </Link>
+
+              {/* ---------- 2-column dropdown ---------- */}
+              <div
+                className="absolute left-0 mt-0 w-[32rem] bg-card border border-border rounded-lg shadow-lg 
+                  opacity-0 invisible group-hover:opacity-100 group-hover:visible 
+                  transition-all z-50 p-4"
+              >
+                <div className="grid grid-cols-2 gap-x-6">
+                  {/* ── COLUMN 1 ── */}
+                  <div className="space-y-4">
+                    {/* Core Infrastructure */}
+                    <div>
+                      <p className="font-medium text-sm text-accent mb-1">
+                        Core Infrastructure
+                      </p>
+                      <Link
+                        href="/services/infrastructure"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Digital Infrastructure
+                      </Link>
+                      <Link
+                        href="/services/infrastructure-solutions"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Infrastructure Solutions
+                      </Link>
+                      <Link
+                        href="/services/storage"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Storage Solutions
+                      </Link>
+                    </div>
+
+                    {/* Security & Networking */}
+                    <div>
+                      <p className="font-medium text-sm text-accent mb-1">
+                        Security & Networking
+                      </p>
+                      <Link
+                        href="/services/information-security"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Information Security
+                      </Link>
+                      <Link
+                        href="/services/network-solutions"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Network Solutions
+                      </Link>
+                      <Link
+                        href="/services/security-surveillance"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Security & Surveillance
+                      </Link>
+                    </div>
+
+                    {/* Cloud & Managed Services */}
+                    <div>
+                      <p className="font-medium text-sm text-accent mb-1">
+                        Cloud & Managed Services
+                      </p>
+                      <Link
+                        href="/services/cloud-solutions"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Cloud Solutions
+                      </Link>
+                      <Link
+                        href="/services/managed-services"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Managed Services
+                      </Link>
+                    </div>
+                  </div>
+
+                  {/* ── COLUMN 2 ── */}
+                  <div className="space-y-4">
+                    {/* Smart & Automation */}
+                    <div>
+                      <p className="font-medium text-sm text-accent mb-1">
+                        Smart & Automation
+                      </p>
+                      <Link
+                        href="/services/elv-automation"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        ELV & Automation
+                      </Link>
+                      <Link
+                        href="/services/automation"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Automation
+                      </Link>
+                      <Link
+                        href="/services/iot"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        IoT
+                      </Link>
+                      <Link
+                        href="/services/smart-parking"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Smart Parking
+                      </Link>
+                    </div>
+
+                    {/* Telecom & AV */}
+                    <div>
+                      <p className="font-medium text-sm text-accent mb-1">
+                        Telecom & AV
+                      </p>
+                      <Link
+                        href="/services/telecommunication"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Telecommunication
+                      </Link>
+                      <Link
+                        href="/services/audio-visual"
+                        onClick={handleNavClick}
+                        className="block px-3 py-1.5 hover:bg-muted text-sm"
+                      >
+                        Audio Visual System
+                      </Link>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
+            <Link
+              href="/projects"
+              onClick={handleNavClick}
+              className="text-foreground hover:text-secondary transition"
+            >
+              Projects
+            </Link>
+
+            <Link
+              href="/products"
+              onClick={handleNavClick}
+              className="text-foreground hover:text-secondary transition"
+            >
+              Products
+            </Link>
+            <Link
+              href="/partners"
+              onClick={handleNavClick}
+              className="text-foreground hover:text-secondary transition"
+            >
+              Partners
+            </Link>
+            <Link
+              href="/news"
+              onClick={handleNavClick}
+              className="text-foreground hover:text-secondary transition"
+            >
+              News & Events
+            </Link>
             <Link
               href="/contact"
               onClick={handleNavClick}
@@ -113,6 +267,7 @@ export function Navigation() {
             >
               About
             </Link>
+
             <Link
               href="/services/infrastructure"
               onClick={handleNavClick}
